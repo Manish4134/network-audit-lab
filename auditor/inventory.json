@@ -11,7 +11,7 @@
   },
   {
     "name": "cisco-rtr1",
-    "host": "192.168.255.138",
+    "host": "192.168.255.10",
     "vendor": "cisco_ios",
     "mode": "shell",
     "username": "audit",
@@ -21,7 +21,7 @@
   },
   {
     "name": "cisco-sw1",
-    "host": "192.168.255.139",
+    "host": "192.168.255.11",
     "vendor": "cisco_ios_l2",
     "mode": "shell",
     "username": "audit",
